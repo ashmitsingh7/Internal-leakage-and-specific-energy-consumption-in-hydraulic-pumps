@@ -1,0 +1,22 @@
+check,passed,detail
+stable-cycle-count,True,1449
+total-cycle-count,True,2205 total; 756 unstable
+matched-strata-count,True,48 matched; 0 unmatched
+bootstrap-configuration,True,seed=20261123; replicates=10000
+R_EH-class-summary-0,True,old=1.5026573695376853; new=1.5026573695376853
+stable-class-count-0,True,489 cycles
+SEC-canonical-vs-sensitivity-0,True,canonical=5.300555154459633; sensitivity=5.300555154459633
+R_EH-class-summary-1,True,old=1.8502881828070175; new=1.8502881828070175
+stable-class-count-1,True,480 cycles
+SEC-canonical-vs-sensitivity-1,True,canonical=6.607105407320495; sensitivity=6.607105407320495
+R_EH-class-summary-2,True,old=1.9514334530216384; new=1.9514334530216384
+stable-class-count-2,True,480 cycles
+SEC-canonical-vs-sensitivity-2,True,canonical=6.983219769305803; sensitivity=6.983219769305803
+R_EH-contrast-1-unchanged,True,"estimate 0.34688786938360455 -> 0.34688786938360455; CI [0.205997810095423,0.5013708257722298] -> [0.205997810095423,0.5013708257722298]"
+R_EH-contrast-2-unchanged,True,"estimate 0.44803313959822555 -> 0.44803313959822555; CI [0.2814469553943122,0.6290471474536187] -> [0.2814469553943122,0.6290471474536187]"
+SEC-contrast-vs-sensitivity-1,True,canonical=1.3055322626045447; sensitivity=1.3055322626045447
+SEC-contrast-vs-sensitivity-2,True,canonical=1.6816466245898518; sensitivity=1.6816466245898518
+SEC-decomposition-closes-1_minus_0,True,components=1.3055322626045447; observed=1.3055322626045447
+SEC-decomposition-closes-all-strata-1_minus_0,True,48 strata; closure=True
+SEC-decomposition-closes-2_minus_0,True,components=1.681646624589852; observed=1.6816466245898518
+SEC-decomposition-closes-all-strata-2_minus_0,True,48 strata; closure=True

@@ -1,0 +1,239 @@
+{
+    "plotting_plan": [
+        {
+            "figure_id": "fig_methodology_dual_path_overview",
+            "title": "Methodological Framework: Parallel Experimental and Simulation Investigations",
+            "plot_type": "diagram",
+            "data_source": "idea.md",
+            "objective": "A block diagram illustrating the two independent investigation paths: (1) Experimental association study using the UCI/ZeMA dataset and (2) Physics-based simulation using the Simscape Triplex-Pump model.",
+            "aspect_ratio": "16:9"
+        },
+        {
+            "figure_id": "fig_experimental_sec_v_cooler_leakage",
+            "title": "Impact of Leakage Severity on SEC_V across Cooler Conditions",
+            "plot_type": "plot",
+            "data_source": "experimental_log.md",
+            "objective": "Bar chart visualizing mean SEC_V (kWh/m3) for no leakage, weak, and severe leakage labels at 3%, 20%, and 100% cooler conditions based on Table 2.",
+            "aspect_ratio": "4:3"
+        },
+        {
+            "figure_id": "fig_experimental_power_flow_decomposition",
+            "title": "Percentage Changes in Electrical Power vs. Volume Flow",
+            "plot_type": "plot",
+            "data_source": "experimental_log.md",
+            "objective": "Grouped bar chart showing the divergence between electrical power increases and flow decreases (Table 4) to explain the SEC_V penalty drivers.",
+            "aspect_ratio": "3:2"
+        },
+        {
+            "figure_id": "fig_simscape_crank_speed_drift",
+            "title": "Simulated Crank Speed and Power Drift over Time",
+            "plot_type": "plot",
+            "data_source": "experimental_log.md",
+            "objective": "Line plot showing the non-converged trajectory of crank speed and electrical power during a 12s healthy-run simulation (Table 5 data).",
+            "aspect_ratio": "16:9"
+        },
+        {
+            "figure_id": "fig_simscape_solver_sensitivity",
+            "title": "Solver Tolerance Sensitivity Analysis",
+            "plot_type": "plot",
+            "data_source": "experimental_log.md",
+            "objective": "Small-scale bar chart showing the negligible impact (percentage change) of RelTol 1e-3 vs 1e-5 on primary metrics (Table 7).",
+            "aspect_ratio": "1:1"
+        }
+    ],
+    "intro_related_work_plan": {
+        "introduction_strategy": {
+            "hook_hypothesis": "Decarbonization in industrial pumping requires precise quantification of energy penalties associated with component degradation rather than simple fault detection.",
+            "problem_gap_hypothesis": "Current diagnostic frameworks often prioritize fault classification accuracy over the energetic cost (SEC) associated with different leak severities and operating environments (e.g., thermal conditions).",
+            "search_directions": [
+                "Find highly cited papers establishing the energy footprint of industrial hydraulic systems and pumping infrastructure.",
+                "Search for surveys on Specific Energy Consumption (SEC) as a metric for industrial efficiency and condition monitoring.",
+                "Identify foundational papers on the ZeMA hydraulic platform and its contribution to benchmark datasets."
+            ]
+        },
+        "related_work_strategy": {
+            "overview": "The related work will bridge the gap between data-driven condition monitoring and physics-based diagnostic modeling.",
+            "subsections": [
+                {
+                    "subsection_title": "2.1 Data-Driven Condition Monitoring for Hydraulic Systems",
+                    "methodology_cluster": "Classification and Feature Engineering on Hydraulic Datasets",
+                    "sota_investigation_mission": "Identify current SOTA methods (2020-2025) for fault diagnosis on the UCI/ZeMA hydraulic dataset. Focus on leakage detection accuracy.",
+                    "limitation_hypothesis": "Existing methods focus on the 'what' (detection) rather than the 'so what' (quantifying energy-volume penalties in kWh/m3).",
+                    "limitation_search_queries": [
+                        "UCI hydraulic dataset fault detection classification accuracy",
+                        "Energy penalty quantification of pump leakage in industrial systems"
+                    ],
+                    "bridge_to_our_method": "Our method shifts focus from classification to quantifying the Specific Energy Consumption (SEC_V) penalty across matched configurations."
+                },
+                {
+                    "subsection_title": "2.2 Physics-Based Simulation of Reciprocating Pumps",
+                    "methodology_cluster": "Lumped-Parameter and Simscape Modeling",
+                    "sota_investigation_mission": "Find recent research (pre-2025-11) utilizing MATLAB/Simscape for industrial pump diagnostics and digital twins.",
+                    "limitation_hypothesis": "Simulations often assume steady-state convergence without reporting trajectory drift or PI controller instability during initialization.",
+                    "limitation_search_queries": [
+                        "Simscape triplex pump simulation convergence issues",
+                        "Dynamic modeling of reciprocating pumps PI controller performance"
+                    ],
+                    "bridge_to_our_method": "We provide a provisional diagnostic analysis of simulation stability and duration sensitivity before proceeding to fault emulation."
+                }
+            ]
+        }
+    },
+    "section_plan": [
+        {
+            "section_title": "Abstract",
+            "subsections": [
+                {
+                    "subsection_title": "Abstract Content",
+                    "content_bullets": [
+                        "Motivation: Quantifying degradation-induced energy penalties is vital for industrial decarbonization.",
+                        "Method 1: Analysis of the ZeMA/UCI dataset (internal gear pump) across 48 matched configurations to associate leakage with SEC_V.",
+                        "Method 2: Physics-based Simscape simulation of a triplex reciprocating pump to assess healthy-run stability.",
+                        "Key Findings: Experimental leakage at 3% cooler condition causes SEC_V increases up to 82.29%; simulation shows significant trajectory drift and non-convergence."
+                    ],
+                    "citation_hints": []
+                }
+            ]
+        },
+        {
+            "section_title": "1. Introduction",
+            "subsections": [
+                {
+                    "subsection_title": "1.1 Context",
+                    "content_bullets": [
+                        "Significance of industrial pumping systems in global energy consumption.",
+                        "The role of Specific Energy Consumption (SEC) as a diagnostic and efficiency metric."
+                    ],
+                    "citation_hints": []
+                },
+                {
+                    "subsection_title": "1.2 Contributions",
+                    "content_bullets": [
+                        "Quantification of SEC_V penalties for leakage in a hydraulic platform.",
+                        "Stability and sensitivity analysis of a provisional physics-based triplex-pump model."
+                    ],
+                    "citation_hints": []
+                }
+            ]
+        },
+        {
+            "section_title": "3. Experimental Platform and Dataset",
+            "subsections": [
+                {
+                    "subsection_title": "3.1 Data Source and Instrumentation",
+                    "content_bullets": [
+                        "Detail the UCI/ZeMA dataset 447 platform: PGI100 internal-gear pump.",
+                        "Specifications: 48 matched configurations, sensors EPS1 (100Hz) and FS1 (10Hz)."
+                    ],
+                    "citation_hints": [
+                        "Helwig et al. (Condition Monitoring of Hydraulic Systems)",
+                        "research paper or technical report introducing 'UCI Machine Learning Repository dataset 447'"
+                    ]
+                },
+                {
+                    "subsection_title": "3.2 Metric Definitions",
+                    "content_bullets": [
+                        "Formalize SEC_V using integration of electrical power (EPS1) and volume flow (FS1).",
+                        "Define the matching procedure for configuration-controlled comparisons."
+                    ],
+                    "citation_hints": []
+                }
+            ]
+        },
+        {
+            "section_title": "4. Simscape Triplex-Pump Model and Methods",
+            "subsections": [
+                {
+                    "subsection_title": "4.1 Model Architecture",
+                    "content_bullets": [
+                        "Describe the physics-based triplex reciprocating-pump framework.",
+                        "Discuss the PI speed controller and torque command logic."
+                    ],
+                    "citation_hints": [
+                        "research paper or technical report introducing 'MathWorks Simscape Triplex Pump example'",
+                        "research paper or technical report introducing 'MATLAB R2026b'"
+                    ]
+                },
+                {
+                    "subsection_title": "4.2 Simulation Protocol",
+                    "content_bullets": [
+                        "Define healthy-run windows (3s to 30s) and solver settings (RelTol).",
+                        "Address unresolved parameters: 1.0731 reference multiplier and 24V source voltage."
+                    ],
+                    "citation_hints": []
+                }
+            ]
+        },
+        {
+            "section_title": "5. Results",
+            "subsections": [
+                {
+                    "subsection_title": "5.1 Experimental Leakage Association",
+                    "content_bullets": [
+                        "Present mean SEC_V by cooler and label (Table 2).",
+                        "Analyze matched SEC_V changes (Table 3): severe leakage (+82.29% at 3% cooler).",
+                        "Decompose changes into power and flow components (Table 4)."
+                    ],
+                    "citation_hints": []
+                },
+                {
+                    "subsection_title": "5.2 Simulation Diagnostics (Provisional)",
+                    "content_bullets": [
+                        "Report healthy-run performance and drift (Table 5).",
+                        "Analyze duration sensitivity: speed drift >2.5% over 12s (Table 6).",
+                        "Verify negligible solver sensitivity (Table 7)."
+                    ],
+                    "citation_hints": []
+                }
+            ]
+        },
+        {
+            "section_title": "6. Discussion",
+            "subsections": [
+                {
+                    "subsection_title": "6.1 Thermal-Degradation Interactions",
+                    "content_bullets": [
+                        "Discuss why the 3% cooler condition exhibits extreme SEC_V sensitivity compared to 20/100%.",
+                        "Analyze the role of accumulator pressure and valve settings in modulating penalties."
+                    ],
+                    "citation_hints": []
+                },
+                {
+                    "subsection_title": "6.2 Simulation Stability Analysis",
+                    "content_bullets": [
+                        "Analyze the PI controller's failure to reach the 1028.03 rpm reference.",
+                        "Discuss the drift in integral vs. proportional contributions."
+                    ],
+                    "citation_hints": []
+                }
+            ]
+        },
+        {
+            "section_title": "7. Limitations",
+            "subsections": [
+                {
+                    "subsection_title": "7.1 Methodological Boundaries",
+                    "content_bullets": [
+                        "Architectural differences: gear pump (Exp) vs. triplex pump (Sim).",
+                        "Lack of validation: Simulation results are provisional and non-converged.",
+                        "Experimental labels represent emulated classes, not measured clearances."
+                    ],
+                    "citation_hints": []
+                }
+            ]
+        },
+        {
+            "section_title": "8. Conclusion",
+            "subsections": [
+                {
+                    "subsection_title": "8.1 Summary and Future Work",
+                    "content_bullets": [
+                        "Reiterate the quantification of energy penalties for industrial monitoring.",
+                        "Propose future work: resolving Simscape convergence and conducting a controlled leakage sweep."
+                    ],
+                    "citation_hints": []
+                }
+            ]
+        }
+    ]
+}

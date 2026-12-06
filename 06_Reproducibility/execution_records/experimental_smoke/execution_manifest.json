@@ -1,0 +1,45 @@
+{
+  "R_EH_definition": "full-cycle integral EPS1 / full-cycle integral PS1*FS1",
+  "R_EH_flow_channel": "FS1 linearly interpolated from 10 Hz to 100 Hz",
+  "R_EH_interval_s": [
+    0.0,
+    59.99
+  ],
+  "R_EH_pressure_channel": "PS1",
+  "SEC_V_interval_s": [
+    10.0,
+    59.9
+  ],
+  "SEC_V_sample_rule": "sum(samples) * dt, matching preserved dossier convention",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261123,
+  "bootstrap_unit": "matched operating-condition stratum",
+  "cycle_index_convention": "zero-based source row index; retained in every output",
+  "data_dir": "02_Experimental_Study/original_data",
+  "duplicate_assignments": 0,
+  "duplicate_cycle_ids": 0,
+  "invalid_observations": 0,
+  "matched_strata": 48,
+  "missing_cycle_ids": 0,
+  "negative_flow_samples": 0,
+  "numpy": "1.26.4",
+  "original_platform_sec_volume_sha256": "232351af31f7780d3b26763801896ae04170068f63cacb97b4add9356798dda4",
+  "output_dir": "06_Reproducibility/execution_records/experimental_smoke",
+  "pipeline": "experimental_analysis.uci_pipeline",
+  "pipeline_sha256": "9d28ec55610e55b0c1dc20a47cfeb92457d05e4aac13ca226c699f3782d66547",
+  "platform": "Linux-x86_64",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "runner_sha256": "f70201c99889630a02ba7c6abf2cc3b55381cddd164feb198d197995e2d9d365",
+  "source_rows": 2205,
+  "source_sha256": {
+    "EPS1.txt": "2a8d13ca793bb36c0ec4afd27b0103b97b3c1b5a176677be5e7a2ae98c277ab9",
+    "FS1.txt": "7ff09b17047f776befc136b7902bc7bd4419f96dc107a7ae94d8c412effe0375",
+    "PS1.txt": "168e2e663bb511043a15a9c978b93a6e0280b27b113133d0a26f738170af39c0",
+    "description.txt": "a115e362976a4532bc7d28c471caa257514584bb3f4f6f06f760ca1236761a63",
+    "documentation.txt": "9fe5ce23d5b850df9bf38335588aa98601475b42b7551d10e84b1d075f7b62b4",
+    "profile.txt": "867987ca884b2f0fd607ad3918329eba887d095af2befa21122cea518eaa584a"
+  },
+  "stable_cycles": 1449,
+  "unmatched_strata": 0,
+  "unstable_cycles_excluded": 756
+}

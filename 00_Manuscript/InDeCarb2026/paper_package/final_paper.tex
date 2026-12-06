@@ -1,0 +1,383 @@
+% InDeCarb 2026
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{hyperref}
+\usepackage{siunitx}
+
+\title{Quantifying Degradation-Induced Specific Energy Penalties in Industrial Pumping Systems: An Experimental Association Study and a Provisional Physics-Based Triplex-Pump Simulation}
+
+\author{
+\IEEEauthorblockN{Ashmit Singh}
+\IEEEauthorblockA{School of Electronics Engineering\\
+VIT Vellore, Tamil Nadu, India\\
+ashmitsingh719@gmail.com}
+\and
+\IEEEauthorblockN{Arushi Mehrotra}
+\IEEEauthorblockA{School of Mechanical Engineering\\
+VIT Vellore, Tamil Nadu, India}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Leakage-related conditions in hydraulic pumps may raise the electrical energy needed per unit of delivered volume, but their magnitude and dependence on operating conditions are not well quantified. This paper reports two independent investigations. First, an analysis of an experimental hydraulic test-rig dataset (UCI/ZeMA, 2,205 cycles) compares volume-based specific electrical energy consumption (SEC\_V) across three cooler conditions and three pump-leakage labels in 48 matched operating configurations, integrating motor power and measured flow at their native sampling rates over $t\in[10.00,59.90]$~s. Group-mean SEC\_V rises with leakage label in all cooler regimes: by 3.57\% and 5.71\% (weak and severe) at the 20\% cooler condition, by 3.36\% and 5.53\% at 100\%, and by 62.42\% and 82.29\% at 3\%, where the effect is also strongly configuration-dependent. Second, a physics-based Simscape simulation of a triplex reciprocating pump at a healthy reference was analysed over 3--30~s windows. Duration-dependent drift in electrical power, flow and speed remains above a 0.5\% criterion, so no converged healthy operating point is established, and the planned seal-leakage sweep has not been run. The experimental result is an association with emulated leakage in a different pump architecture, not a validation of the simulation. We discuss the complementary role of the two studies and the conditions under which a leakage-related energy penalty could be claimed for a triplex pump.
+\end{abstract}
+
+\begin{IEEEkeywords}
+hydraulic pumping systems; specific energy consumption; leakage; condition monitoring; triplex reciprocating pump; Simscape; experimental platform.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\label{sec:intro}
+Pumping systems account for a substantial share of industrial electrical consumption. Internal leakage reduces delivered flow and can increase the energy required per unit of delivered volume, yet this relationship depends on operating conditions that are rarely controlled in field data.
+
+This paper addresses two questions. (i) In an experimental hydraulic test rig, how is volume-based electrical energy consumption associated with emulated pump-leakage labels across operating configurations? (ii) What does a physics-based simulation of a triplex reciprocating pump currently establish about healthy-operation energy and flow behaviour, and what remains open before a leakage sweep can be interpreted?
+
+The two investigations use different pump architectures and different evidence types. The experimental analysis is observational. The simulation is a model-based study. They are complementary, not mutually validating. Section~\ref{sec:discussion} sets out the boundary between them.
+
+\section{Background and Motivation}
+\label{sec:background}
+Volume-based specific energy consumption, SEC\_V, normalises electrical energy by delivered volume and so combines electrical input and flow delivery. An increase in SEC\_V can arise from higher electrical input, lower delivered flow, or both. Decomposing the change is necessary before attributing it to any mechanism (Section~\ref{sec:results_exp}).
+
+Matched comparison matters because operating conditions change both energy input and flow. Comparing leakage groups without controlling cooler, valve and accumulator settings would confound leakage with operating profile.
+
+\section{Experimental Platform and Dataset}
+\label{sec:platform}
+
+\subsection{Platform}
+The dataset originates from a hydraulic test rig described in the UCI Machine Learning Repository \cite{helwig2015uci} and in the associated dissertation \cite{helwig2018diss}. The rig comprises a primary working circuit and a secondary cooling-filtration circuit sharing a tank. The primary pump is a PGI100 internal-gear pump with nominal flow 7.5~L/min. Pump leakage is emulated with switchable bypass orifices returning part of the pump flow to the tank \cite{helwig2018diss}. The labels are emulated fault classes, not measured seal clearances or naturally developed wear.
+
+\subsection{Measurements}
+Table~\ref{tab:dataset} lists the channels used. Only EPS1 and FS1 enter the primary energy calculation. FS2 is not used. The 16 matched configurations per cooler condition are settings of one rig; they are not 16 independent pump specimens.
+
+\begin{table}[t]
+\centering
+\caption{UCI/ZeMA dataset and channels used.}
+\label{tab:dataset}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Item & Value \\
+\midrule
+Source & UCI dataset 447, DOI 10.24432/C5CW21, CC BY 4.0 \cite{helwig2015uci} \\
+Cycles & 2,205 (60~s each) \\
+Stable cycles (flag = 0) & 1,449 (489 no leakage; 480 weak; 480 severe) \\
+Experimental runs & 144 stable runs (194 contiguous runs before filtering) \\
+Matched configurations & 48 (16 per cooler condition) \\
+Electrical motor power, EPS1 & 100~Hz, W \\
+Pressure, PS1--PS6 & 100~Hz, bar (not used in primary SEC) \\
+Primary flow, FS1 & 10~Hz, L/min \\
+Secondary flow, FS2 & 10~Hz, L/min (not used) \\
+Cooler condition & 3, 20, 100~\% \\
+Valve condition & 73, 80, 90, 100~\% \\
+Accumulator pressure & 90, 100, 115, 130~bar \\
+Leakage label & 0 (none), 1 (weak), 2 (severe) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Matching and aggregation}
+Contiguous run identifiers were assigned before the stable-cycle filter, starting a new run whenever cooler, valve, leakage or accumulator changed. Stable cycles were then summed within each run. Each no-leakage run was matched with the weak- and severe-leakage runs sharing the same cooler, accumulator and valve settings.
+
+\subsection{Energy and volume}
+Electrical energy and volume were integrated over the common interval $t\in[10.00,59.90]$~s, each channel at its own sampling rate:
+\begin{equation}
+E_{e,i}=\int \mathrm{EPS1}_i(t)\,dt \quad [\mathrm{J}]
+\label{eq:Ee}
+\end{equation}
+\begin{equation}
+V_{\mathrm{FS1},i}=\frac{10^{-3}}{60}\int \mathrm{FS1}_i(t)\,dt \quad [\mathrm{m}^3]
+\label{eq:V}
+\end{equation}
+with FS1 in L/min and $t$ in s. For run $r$, $E_{e,r}$ and $V_r$ are sums over the stable cycles in $r$, and
+\begin{equation}
+\mathrm{SEC}_{V,r}=\frac{E_{e,r}/3.6\times10^6}{V_r} \quad [\mathrm{kWh/m}^3].
+\label{eq:SEC}
+\end{equation}
+Percentage contrasts relative to the no-leakage run are
+\begin{equation}
+\Delta\mathrm{SEC}_{d,0}(\%)=100\left(\frac{\mathrm{SEC}_d}{\mathrm{SEC}_0}-1\right),\quad d\in\{\mathrm{weak},\mathrm{severe}\}.
+\label{eq:delta}
+\end{equation}
+The integration window is 49.9~s, not 50~s, because FS1's last sample is at 59.9~s.
+
+\subsection{Power--flow decomposition}
+For a common duration $T$, $\mathrm{SEC}_V=P_e/(3.6\times10^6 Q)$, with $P_e=E_e/T$ and $Q=V/T$. For each matched configuration,
+\begin{equation}
+\frac{\mathrm{SEC}_{V,d}}{\mathrm{SEC}_{V,0}}=\frac{P_{e,d}/P_{e,0}}{Q_d/Q_0}.
+\label{eq:decomp}
+\end{equation}
+This identity is exact per configuration. Means of percentage changes must not be combined algebraically as if they were ratios of group means.
+
+\section{Simscape Triplex-Pump Model and Methods}
+\label{sec:simscape}
+
+\subsection{Model}
+The simulation uses the MathWorks Simscape triplex reciprocating-pump example \cite{mathworks_triplex}, archive tag 25.2.2.7, executed in MATLAB R2026b Update~1 (version 26.2.0.3433840) with Simscape 26.2. The archive is declared compatible with R2025b; the results have not been verified on R2025b. The model is a physics-based simulation; no physical triplex pump was available, and the model is not validated against measurements.
+
+\subsection{Instrumentation and definitions}
+The model contains a DC source, a series current sensor in the source branch, inlet and outlet pressure sensors referenced to atmospheric reservoirs at 0.101325~MPa, flow measurement, crank-speed measurement, and a PI speed controller with pump-side feedback that commands motor-drive torque. Logged pressures are gauge-relative. Definitions used:
+\begin{equation}
+\Delta p=p_{\mathrm{out}}-p_{\mathrm{in}}
+\label{eq:dp}
+\end{equation}
+\begin{equation}
+P_h=\Delta p\,Q
+\label{eq:Ph}
+\end{equation}
+\begin{equation}
+P_e=V_{\mathrm{dc}}\,I
+\label{eq:Pe}
+\end{equation}
+\begin{equation}
+E_e=\int P_e\,dt,\quad W_h=\int P_h\,dt,\quad V=\int Q\,dt
+\label{eq:integrals}
+\end{equation}
+\begin{equation}
+R_{EH}=E_e/W_h,\quad \mathrm{SEC}_V=E_e/(3.6\times10^6 V).
+\label{eq:metrics}
+\end{equation}
+$P_e$ is electrical power at the source boundary. It is not motor-winding terminal power or mechanical shaft power. $P_h$ is pressure power; it does not include elevation or velocity-head terms.
+
+Source voltage. $V_{\mathrm{dc}}$ is taken as 24~V. The later baseline-validation report records the active ideal DC source as 24~V and the source-branch series current sensor as the measurement used for $I$ in \eqref{eq:Pe}; the earlier assessment retained this as an open check. Pressure referencing is likewise recorded in that report as gauge-relative, because both pressure sensors measure against reservoir (IL) blocks set to atmospheric 0.101325~MPa. Both checks are therefore treated as resolved in the later report, but they were not part of the original evidence base, and the final paper retains the limitation in Section~\ref{sec:limits}.
+
+\subsection{Speed reference}
+The declared gearbox ratio is 2:1. The model parameter \texttt{TRP\_Par.Spec.target\_spd} is 958~rpm. The active controller reference is $958\times1.0731=1028.03$~rpm. The 1.0731 factor is not the gearbox ratio, and its purpose is unresolved. It has not been altered.
+
+\subsection{Healthy-run protocol and run provenance}
+Healthy runs were performed with the same model checksum, fault-off configuration, controller settings, VariableStepAuto solver, RelTol $1\times10^{-3}$, and initial conditions unless stated otherwise. The 3, 6, 9 and 12~s values in Table~\ref{tab:healthy} are matched 18-revolution windows taken from one continuous 12~s trajectory, not four independent simulations. The 20 and 30~s runs were separate fresh healthy simulations with the same plant and solver settings; the 20~s run retained controller-port logging and Simscape physical-log retention off, and the 30~s run used the same settings. The 10~s solver-sensitivity run used RelTol $1\times10^{-5}$ with all other settings unchanged. A 60~s attempt exited with code 137 and produced an unreadable MAT file; it contributes no measurements.
+
+Table~\ref{tab:provenance} summarises the provenance of the windows used in the simulation tables. ``Helper-selected'' means the window was chosen by the project's complete-revolution heuristic; ``matched'' means the last 18 complete revolutions within a fixed trajectory.
+
+\begin{table}[t]
+\centering
+\caption{Simulation run and window provenance.}
+\label{tab:provenance}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llll@{}}
+\toprule
+Duration & Window type & Window (s) & Use \\
+\midrule
+3--12 s & Matched 18 rev & 1.8273--2.9514 etc. & Table~\ref{tab:healthy}, Table~\ref{tab:dur} \\
+20 s & First/last 18 rev & 9.7993--10.8984 / 18.8855--19.9664 & Table~\ref{tab:dur} \\
+30 s & First/last 18 rev & 14.9669--16.0546 / 28.9188--29.9876 & Table~\ref{tab:dur}, Table~\ref{tab:earlylate} \\
+10 s & Solver sensitivity & 3.3874--4.5057 / 8.8813--9.9827 & Table~\ref{tab:solver} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Results: Experimental Platform}
+\label{sec:results_exp}
+
+\begin{table}[t]
+\centering
+\caption{Mean SEC\_V by cooler condition and leakage label (kWh/m$^3$), $n=16$ matched configurations per cell.}
+\label{tab:secv}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Cooler & No leakage & Weak & Severe \\
+\midrule
+3\% & 5.3016 & 8.6282 & 9.6781 \\
+20\% & 5.0814 & 5.2629 & 5.3715 \\
+100\% & 5.2296 & 5.4053 & 5.5189 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Relative change in group-mean SEC\_V compared with the no-leakage group (\%), with count of positive matched comparisons.}
+\label{tab:delta}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Cooler & Weak & Severe & Positive pairs \\
+\midrule
+3\% & +62.42 & +82.29 & 16/16 both \\
+20\% & +3.57 & +5.71 & 16/16 both \\
+100\% & +3.36 & +5.53 & 16/16 both \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All 48 weak and all 48 severe contrasts are positive. Severe SEC\_V exceeds weak SEC\_V in 47 of 48 configurations; the exception is cooler 3\%, accumulator 90~bar, valve 90\%. These percentages are ratios of group means (Table~\ref{tab:secv}), not means of the 16 individual matched percentage changes. The 16/16 positive counts are separate directional observations.
+
+A reconciliation issue is recorded explicitly. An earlier report gave matched ratio changes of +3.80\% (weak) and +6.13\% (severe) at 20\% cooler, and +3.60\% and +5.97\% at 100\%. These do not match Table~\ref{tab:delta}. The group-mean ratios from Table~\ref{tab:secv} reproduce Table~\ref{tab:delta} (for example, $5.2629/5.0814=1.0357$ at 20\% weak). The earlier values are not reproduced by either the group-mean or the mean-of-ratios aggregation from the 48-row table. They are excluded from this paper until traced to their source.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{figure_sources/fig2_sec_v_cooler.png}
+\caption{Mean SEC\_V by cooler condition and leakage label, with 16 matched configurations per cell. Units kWh/m$^3$.}
+\label{fig:secv}
+\end{figure}
+
+\subsection{Power and flow decomposition}
+\label{sec:decomp}
+
+\begin{table}[t]
+\centering
+\caption{Mean matched changes in electrical power and FS1 flow relative to no leakage (\%).}
+\label{tab:powerflow}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Cooler & Leakage & Electrical power & FS1 flow \\
+\midrule
+3\% & Weak & +6.77 & $-30.59$ \\
+3\% & Severe & +8.69 & $-36.31$ \\
+20\% & Weak & +0.34 & $-3.12$ \\
+20\% & Severe & +0.82 & $-4.62$ \\
+100\% & Weak & +0.45 & $-2.82$ \\
+100\% & Severe & +0.98 & $-4.31$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At 20\% and 100\% cooler, electrical input changes by less than 1\%, while measured flow falls by about 2.8--4.6\%. The SEC\_V increase there is therefore associated mainly with reduced measured flow. At 3\%, both electrical input and flow change substantially. Equation~\eqref{eq:decomp} applies per configuration; these are means of percentage changes and are descriptive.
+
+\subsection{Dependence on cooler condition}
+The matched SEC\_V increase is small and tightly grouped at 20\% and 100\% cooler, and large and variable at 3\%. At 3\%, the weak-leakage increase at accumulator 130~bar is about 3.9--4.1\%, much smaller than at lower accumulator settings. This configuration dependence means a single pooled figure would understate the variation.
+
+\subsection{Statistical treatment}
+Consecutive cycles are correlated, so per-cycle tests overstate precision. The earlier checks of this type concerned the superseded pressure-based $R_{EH}$ analysis, not the SEC\_V result, and are not reported as inference here. If an inferential statement is added for SEC\_V, a block-based test should be performed and reported. The 16 configurations per cooler condition are descriptive units, not independent replicates. Configuration-level matched changes are not summarised as intervals because $n=16$ per cooler and the chronological design does not support inferential testing.
+\section{Results: Simscape Healthy Run}
+\label{sec:results_sim}
+
+\subsection{Steady-state acceptance criterion}
+The project criterion is operational, not a measured uncertainty bound: an 18-revolution window is accepted only if all of mean electrical power, hydraulic power, flow and crank speed change by less than 0.5\% between the relevant comparison windows. Percentage change is calculated as
+\begin{equation}
+\Delta x_{i,j}=100\frac{|x_i-x_j|}{|x_j|}.
+\end{equation}
+Consecutive-window agreement is reported separately from trend agreement. A 0.102\% adjacent-window difference does not override a 1.5--3.1\% first-to-last difference.
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Healthy-run performance, matched 18-revolution windows from one 12~s trajectory (provisional).}
+\label{tab:healthy}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+Run & Window (s) & Revs & $P_e$ (W) & $P_h$ (W) & $Q$ (m$^3$/s) & Speed (rpm) & $R_{EH}$ & SEC\_V \\
+\midrule
+3~s & 1.8273--2.9514 & 18 & 636.689 & 475.278 & $6.40997\times10^{-4}$ & 960.777 & 1.339615 & 0.275911 \\
+6~s & 4.8776--5.9908 & 18 & 643.753 & 479.949 & $6.46888\times10^{-4}$ & 970.179 & 1.341294 & 0.276432 \\
+9~s & 7.8383--8.9426 & 18 & 649.625 & 483.822 & $6.51767\times10^{-4}$ & 978.056 & 1.342693 & 0.276865 \\
+12~s & 10.8984--11.9947 & 18 & 654.803 & 487.224 & $6.56047\times10^{-4}$ & 985.079 & 1.343947 & 0.277251 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+For the final 18-revolution window (10.8984--11.9947~s), electrical source input was 717.899~J and useful pressure hydraulic output was 534.172~J; the unallocated difference was 183.727~J, or 25.59\% of source input. Differential pressure and delivered volume are not reported consistently for all matched windows in the available data, so no range is given here. Energies are not comparable across windows of different duration without normalisation.
+
+\begin{table}[t]
+\centering
+\caption{Duration sensitivity (\%, change from first to last window; type of comparison stated).}
+\label{tab:dur}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Comparison & $P_e$ & $P_h$ & $Q$ & Speed & $R_{EH}$ & SEC\_V \\
+\midrule
+3~s to 12~s, matched windows & +2.845 & +2.514 & +2.348 & +2.529 & +0.323 & +0.486 \\
+3~s to 6~s, independent windows & +1.133 & +1.004 & +0.939 & +0.997 & +0.128 & +0.192 \\
+20~s, first to last 18 rev & +1.833 & +1.607 & +1.499 & +1.674 & +0.222 & +0.329 \\
+30~s, first to last windows & +1.902 & +1.660 & +1.547 & +1.768 & +0.239 & +0.350 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Adjacent final 30~s windows agree within 0.102\% for absolute metrics. This local agreement does not establish global convergence. Electrical power, flow and speed exceed the 0.5\% criterion in every comparison.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Solver sensitivity, RelTol $1\times10^{-3}$ versus $1\times10^{-5}$, 10~s run (\%). Maximum change 0.0028\%.}
+\label{tab:solver}
+\begin{tabular}{@{}l r@{}}
+\toprule
+Quantity & Change (\%) \\
+\midrule
+Feedback speed & +0.0001 \\
+$P_e$ & $-0.0010$ \\
+$P_h$ & $-0.0021$ \\
+$Q$ & $-0.0028$ \\
+$R_{EH}$ & +0.0014 \\
+SEC\_V & +0.0021 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Solver tolerance has a negligible effect on the compared metrics. The duration drift is therefore a property of the simulated trajectory, not of the solver tolerance.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{figure_sources/fig6_simscape_drift.png}
+\caption{Simscape crank speed and electrical power over the reported windows. Points are window means from the 3, 6, 9 and 12~s matched windows in Table~\ref{tab:healthy}; they are not a continuous time series. Provisional.}
+\label{fig:drift}
+\end{figure}
+
+\subsection{Controller response and operating-point drift}
+The nominal parameter reference is 958~rpm and the active controller reference is 1028.03~rpm. The corrected startup trace shows a crank-speed peak of 1041.048~rpm at about 0.177~s and a trough of 922.593~rpm at about 0.226~s. An earlier logger reported 1041.061~rpm; the corrected value is used and the discrepancy is noted. Crank speed was 952.797~rpm at 0.30~s and 988.169~rpm at 12~s.
+
+\begin{table}[t]
+\centering
+\caption{Early and late windows from the 30~s drift diagnostic.}
+\label{tab:earlylate}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Quantity & Early & Late & Change (\%) \\
+\midrule
+Crank speed (rpm) & 982.677 & 1010.475 & +2.829 \\
+$P_e$ (W) & 653.252 & 673.316 & +3.071 \\
+$P_h$ (W) & 486.194 & 499.244 & +2.684 \\
+$Q$ (m$^3$/s) & $6.54765\times10^{-4}$ & $6.71144\times10^{-4}$ & +2.501 \\
+PI proportional (N\,m) & 1.8142 & 0.7022 & $-61.29$ \\
+PI integral (N\,m) & 1.3599 & 2.4793 & +82.32 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+These windows are not the same comparison as the first-to-last 18-revolution windows in Table~\ref{tab:dur}; Table~\ref{tab:provenance} distinguishes the window definitions. The integral contribution increases while the proportional contribution decreases. These trends accompany continued drift. The cause is not established: total crank-side resisting torque was not logged. Feedback remains below the 1028.03~rpm reference in the reported later windows, so the controller is not holding that reference at steady state.
+
+\subsection{Torque diagnostic}
+A 30~s replay reproduced the original complete-revolution means across all 493 revolutions (maximum difference 0\%). The derived load equivalent, from logged plunger converter force and velocity plus plunger friction power divided by crank angular speed, changes by $-0.013$\% from early to late (5.75728 to 5.75655~N\,m). Gearbox output torque magnitude rose from 6.348 to 6.363~N\,m. The difference between them is 0.59--0.61~N\,m. This is a partial load estimate, not a complete torque balance; crank and reciprocating inertia and other mechanical torques are excluded.
+
+\section{Discussion}
+\label{sec:discussion}
+
+\textbf{What the experimental platform analysis shows.} Across 48 matched configurations, emulated pump-leakage labels are associated with higher volume-based electrical energy consumption, in every case examined. The increase is associated mainly with reduced measured flow at 20\% and 100\% cooler condition and with both higher input and reduced flow at 3\%. The large, configuration-dependent response at 3\% indicates that the penalty depends strongly on the operating state of the rig. Chronological ordering in the released sequence (a repeated severe--weak--none order within cooler blocks) prevents causal attribution, so these results are associations.
+
+\textbf{What the simulation establishes.} The triplex model yields a reproducible healthy-run power, flow and energy definition. Its solver sensitivity is negligible. However, its absolute operating point drifts with duration, and the controller does not hold its 1028.03~rpm reference in the reported windows. Until this is resolved, any energy penalty computed from the simulation would compare a non-steady baseline.
+
+\textbf{How the studies complement each other.} The experimental analysis supplies evidence that volume-based energy measures respond to leakage-labelled conditions in a separate pump architecture. The simulation supplies a physics-based framework for a different architecture and an identified set of measurement definitions. Neither validates the other. A cross-study quantitative comparison would require a documented method, which is not presented here.
+
+\textbf{What cannot yet be claimed.} A seal-leakage effect on the triplex pump has not been simulated (Case A not run). An equal-service penalty (DEP) has not been computed. No optimisation or energy-saving result exists. No energy closure or complete torque balance has been established. The UCI leakage labels cannot be transferred into Simscape parameters.
+
+\section{Limitations}
+\label{sec:limits}
+\begin{itemize}
+\item Different architectures. The UCI rig uses an internal-gear pump; the simulation uses a triplex reciprocating pump. No direct validation claim is made.
+\item Emulated leakage. Labels are bypass-orifice conditions, not measured wear magnitudes.
+\item Confounding. Leakage labels follow a fixed chronological pattern; the matching controls three recorded settings only.
+\item Single rig. The 16 configurations per cooler condition are not independent specimens.
+\item Simulation steady state. The healthy operating point is not converged.
+\item Provenance. The historical model copy has not been recovered. The current model has a different SHA-256 from the hard-coded historical value; byte identity with historical runs is not proven. Metric definitions were reproduced, a saved trajectory was reproduced by replay, and independent simulations were repeated, but these are not equivalent to historical model identity.
+\item Model readiness. A legacy hydraulic domain (\texttt{foundation.hydraulic.hydraulic}) is unavailable in R2026b. Compile readiness is not established.
+\item Source voltage and pressure reference. 24~V and gauge referencing were unconfirmed in the original assessment; the later baseline-validation report records both as verified. They are reported here as verified in that later report but were not part of the original evidence base.
+\item Failed long run. A 60~s simulation exited with code 137 and its output is unusable.
+\item Reconciliation. The earlier 3.80\% and 6.13\% matched-ratio values are unresolved and excluded.
+\end{itemize}
+
+\section{Conclusion}
+\label{sec:conclusion}
+Two independent investigations are reported. In an experimental hydraulic test rig, volume-based electrical energy consumption is higher under emulated leakage across 48 matched operating configurations, with magnitude strongly dependent on cooler condition. In a physics-based triplex pump simulation, the healthy reference is reproducible in definition but not yet at a converged operating point, and the seal-leakage sweep remains to be run. The strongest defensible conclusion is that leakage-associated energy penalties are measurable in an experimental platform and warrant simulation study in triplex pumps once a converged healthy baseline and an unchanged-command leakage sweep are available.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}
+EOF
+echo done

@@ -1,0 +1,1116 @@
+DATA SHEET
+
+15 FRAME PLUNGER PUMPS
+Stainless Steel
+
+SS Flushed
+
+Duplex SS
+
+Nickel Aluminum
+Bronze
+
+1051
+
+1051C
+
+1051D
+
+1057
+
+SPECIFICATIONS
+
+U.S.
+
+Metric
+
+Flow
+Pressure Range
+Pump RPM*
+Inlet Pressure Range
+Max. Liquid Temp. (NBR)
+
+10 gpm
+100–2200 psi
+958 rpm
+-5–60 psi
+160° F
+
+38 lpm
+6.9–152 bar
+958 rpm
+-0.35–4.1 bar
+71° C
+
+*Pump minimum is 100 RPM.
+Alternative seals available for higher temperatures up to 200° F
+
+Model 1051 Shown
+(Shaft protector included rails sold separately)
+
+ALTERNATE
+SPECIFICATIONS
+
+U.S.
+
+Metric
+
+• Special flushed inlet manifold on model 1051C permits external flush
+for added cooling with high-temperature liquids and lubrication with
+low-lubricity liquids.
+
+Flow
+Pressure Range
+Pump RPM*
+Inlet Pressure Range
+Max. Liquid Temp. (NBR)
+
+12.3 gpm
+100–1800 psi
+1180 rpm
+20–60 psi
+100° F
+
+46.6 lpm
+6.9–124 bar
+1180 rpm
+1.4–4.1 bar
+38° C
+
+• Belt-driven option provides precision flow settings.
+
+*Pump minimum is 100 RPM.
+
+FEATURES
+• Triplex design delivers high efficiency and low pulsation.
+
+• Compact direct-drive with bell housing and flexible coupler assembly.
+NEMA or IEC electric motor or hydraulic options available.
+• Standard NBR seals with alternative options for temperature
+and chemical compatibility.
+
+ALTERNATIVE SEAL CONFIGURATION
+MATERIAL
+NBR
+
+COMMON
+SPECIFICATIONS
+
+U.S.
+
+Metric
+
+Bore
+0.945"
+24 mm
+Stroke
+1.181"
+30 mm
+Crankcase Capacity
+42 oz
+1.26 l
+Inlet Ports (2)
+3/4" NPT(F)
+3/4" NPT (F)
+Flush Ports (2) (1051C)
+1/8" NPT (F)
+1/8" NPT (F)
+Discharge Ports (2)
+1/2" NPT (F)
+1/2" NPT (F)
+Pulley Mounting
+Either Side
+Either Side
+Shaft Diameter
+1.181"
+30 mm
+Weight
+44 lbs
+20 kg
+Dimensions (1051,1051C,1051D) 16.30 x 12.99 x 6.45" 414 x 330 x 164 mm
+Dimensions (1057)
+16.25 x 12.99 x 6.45" 413 x 330 x 164 mm
+
+SUFFIX CODE
+
+MAXIMUM TEMPERATURE
+
+—
+
+160° F
+
+(71° C)
+
+FPM
+
+.0110
+
+180° F
+
+(82° C)
+
+EPDM
+
+.0220
+
+160° F
+
+(71° C)
+
+FFKM
+
+.0770
+
+200° F
+
+(93° C)
+
+HT
+
+.3000
+
+180° F
+
+(82° C)
+
+STHT
+
+.3400
+
+190° F
+
+(88° C)
+
+See Tech Bulletin 002 for inlet conditions and RPM at high temperature.
+
+DETERMINING
+THE PUMP RPM
+
+Rated gpm
+Rated rpm
+
+=
+
+Desired gpm
+Desired rpm
+
+DETERMINING
+THE REQUIRED HP
+
+HP
+(Electric Brake)
+
+=
+
+gpm x psi
+1460
+
+DETERMINING
+MOTOR PULLEY SIZE
+
+Motor Pulley OD
+Pump rpm
+
+=
+
+Pump Pulley OD
+Motor rpm
+
+Refer to pump Service Manual for repair procedure and additional technical information.
+
+PARTS LIST
+ITEM
+5
+8
+9
+10
+11
+12
+15
+20
+25
+32
+33
+37
+38
+40
+48
+49
+50
+51
+53
+54
+55
+56
+64
+65
+69
+70
+75
+88
+89
+90
+95
+96
+97
+98
+99
+100
+101
+106
+120
+121
+126
+127
+128
+139
+162
+163
+164
+166
+167
+168
+171
+172
+174
+185
+
+192
+194
+250
+
+†
+
+1051/C/D
+49651
+134805
+855043
+11340
+43495
+855044
+39060
+48600
+43494
+43211
+14177
+92241
+44428
+92542
+25625
+23170
+133576
+44834
+134848
+27488
+44005
+44664
+43507
+48892
+126592
+43500
+43506
+45675
+45879
+43552
+89651
+43235
+17399
+44041
+44031
+855001
+43554
+44035
+49286
+14762
+48389
+45073
+103692
+45074
+44382
+43248
+43249
+44037
+48793
+44039
+44564
+—
+17617
+49293
+134823
+49188
+134824
+15847
+81258
+855047
+
+MATL
+S
+ALE
+FBR
+NBR
+NBR
+S
+STL
+TNM
+FCM
+ABS
+NBR
+PC
+NBR
+S
+STCP
+NBR
+ALE
+NBR
+ALE
+S
+S
+POP
+CM
+SSBZ
+STCP R
+NBR
+S
+S
+SS
+CC
+SS
+PTFE
+NBR
+SS
+SS
+POP
+—
+NBR
+SSNP
+NBR
+D
+SS
+STG
+SS
+SS
+PTFE
+NBR
+SS
+SS
+SS
+PVDF
+—
+NBR
+SS
+SS
+SS
+SSD
+S
+S
+POP
+
+†
+
+1057
+49651
+134805
+855043
+11340
+43495
+855044
+39060
+48600
+43494
+43211
+14177
+92241
+44428
+92542
+25625
+23170
+133576
+44834
+134848
+27488
+44005
+44664
+43507
+45258
+126592
+43500
+43506
+45675
+45879
+43552
+89651
+43235
+17399
+44041
+44031
+855001
+43554
+44035
+49286
+14762
+48389
+45073
+103692
+45074
+44562
+43248
+43249
+44037
+48793
+44039
+44564
+44832
+17617
+44831
+46706
+—
+—
+15847
+81258
+855047
+
+MATL
+S
+ALE
+FBR
+NBR
+NBR
+S
+STL
+TNM
+FCM
+ABS
+NBR
+PC
+NBR
+S
+STCP
+NBR
+ALE
+NBR
+ALE
+S
+S
+POP
+CM
+SSZZ
+STCP R
+NBR
+S
+S
+SS
+CC
+SS
+PTFE
+NBR
+SS
+SS
+POP
+—
+NBR
+SSNP
+NBR
+D
+SS
+STG
+SS
+NAB
+PTFE
+NBR
+SS
+SS
+SS
+PVDF
+S
+NBR
+NAB
+NAB
+—
+—
+S
+S
+POP
+
+DESCRIPTION
+
+QTY
+
+Screw, HHC Sems (M8 x 20) (See Tech Bulletin 074)
+Cover, Bearing
+Shim, Split, Bearing Cover 2-Piece
+O-Ring, Bearing Cover
+Seal, Oil, Crankshaft
+Shim, Split, Bearing Cover 2-Piece
+Bearing, Roller
+Rod, Connecting Assembly (See Tech Bulletin 074)
+Crankshaft, Dual-End (M30)
+Cap, Oil Filler
+O-Ring, Filler Cap
+Gauge, Oil, Bubble with Gasket (See Tech Bulletin 074)
+Gasket, Flat, Oil Gauge
+Screw, HHC Sems (M6 x 20) (See Tech Bulletin 074)
+Plug, Drain ( 1/4" x 19 BSP)
+O-Ring, Drain Plug
+Cover, Rear
+O-Ring, Rear Cover
+Crankcase (Includes: 54, 55)
+Pin, Guide
+Stud, Manifold (M10 x 45)
+Pan, Oil
+Pin, Crosshead
+Rod, Plunger
+Washer, Oil Seal
+Seal, Oil, Crankcase
+Slinger, Barrier
+Washer, Keyhole
+Collar, Spacer
+Plunger (M24 x 77)
+Stud, Plunger Retainer (M6 x 70)
+Backup Ring, Plunger Retainer
+O-Ring, Plunger Retainer
+Gasket, Plunger Retainer
+Retainer, Plunger (M6) (See Tech Bulletin 074)
+Retainer, Seal 2-Piece
+Wick, Long Tab
+Seal, Low-Pressure with SS-Spring
+Case, Seal (See Tech Bulletin 074)
+O-Ring, Seal Case
+Adapter, Female
+Adapter, Female
+V-Packing
+Adapter, Male
+Plug, Inlet ( 3 /4" NPT[M])
+Backup Ring, Valve Seat
+O-Ring, Seat
+Seat
+Valve
+Spring, Valve
+Retainer, Spring
+Coil Spring, Valve Plug (1057 Only)
+O-Ring, Valve Plug
+Plug, Valve (See Tech Bulletin 074)
+Head, Manifold
+Head, Manifold, Flushed ( 1/8" Flushed Port) (1051C Only)
+Head, Manifold (1051D Only)
+Lockwasher (M10)
+Nut, Hex (M10) (See Tech Bulletin 074)
+Protector, Shaft with Two (2) Screws
+
+8
+2
+0–2
+2
+2
+0–2
+2
+3
+1
+1
+1
+1
+1
+4
+1
+1
+1
+1
+1
+2
+4
+1
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+6
+3
+1
+6
+6
+6
+6
+6
+6
+6
+6
+6
+1
+1
+1
+4
+4
+1
+
+Italics are optional items.
+Bold print part numbers are unique to a particular pump model. † Production parts different from service parts.
+R components comply with RoHS Directive. For additional technical information see www.catpumps.com/literature/tech-bulletins.
+MATERIAL CODES (Not Part of Part Number): ABS=ABS Plastic ALE=Aluminum Epoxy CC=Ceramic CM=Chrome-moly
+D=Acetal EPDM=Ethylene Propylene Diene Monomer FBR=Fiber FCM=Forged Chrome-moly FFKM=Perfluoroelastomer
+FPM=Fluorocarbon HT=High Temp. NAB=Nickel Aluminum Bronze NBR=Medium Nitrile (Buna-N) PC=Polycarbonate
+PE=Ployethylene POP=Polypropylene PTFE=Pure Polytetrafluoroethylene PVDF=Polyvinylidene Fluoride
+S=304SS SS=316SS SSD= Duplex SS SSBZ=316SS/Bronze SSZZ=316SS/Zamak STCP=Steel/Chrome Plated
+STG=Special Blend PTFE White STHT=Special PTFE/High Temp SSNP=316SS/Nickel Plated
+STL=Steel TNM=Special High Strength
+Optional Parts and Accessories and Service parts listed on page 3. Standard and optional Seal and Valve Kits listed on pages 3 and 4.
+
+EXPLODED VIEW
+250
+9
+
+12
+
+Oil Protector Cap
+
+32
+33
+
+20
+
+25
+
+8
+
+51
+
+5
+
+10
+
+11
+
+37
+
+40
+
+50
+38
+
+15
+49
+
+53
+
+48
+
+55
+54
+95
+
+8
+
+65
+15
+64
+
+100
+
+88
+
+75
+
+70
+
+69
+
+Direct
+Mount
+
+11
+
+10
+
+Key
+
+12
+
+56
+
+9
+
+97
+
+99
+
+98
+
+96
+
+90
+
+89
+
+5
+
+101
+174
+172
+(1057 Only) 171
+
+168
+167
+166
+164
+163
+162
+128
+185
+166
+
+121
+126
+127
+
+120
+
+106
+
+127
+
+163
+
+139
+
+168
+174
+
+172
+164
+
+162
+
+Models
+Stainless Steel – 1051
+Stainless Steel Flushed – 1051C
+Duplex Stainless Steel – 1051D
+Nickel Aluminum Bronze – 1057
+March 2025
+
+Discharge
+
+Inlet
+
+192
+194
+
+QTY
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+PART
+33916
+34387
+6107
+6139
+
+167
+171
+
+(1057 Only)
+
+OPTIONAL PARTS AND ACCESSSORIES
+PART
+30067
+30613
+990550
+76513
+30264
+828710
+30059
+34334
+991745
+
+Rail
+Assembly
+
+SERVICE PARTS
+
+DESCRIPTION
+Key (M8 x 7.5 x 25)
+Assembly, Rail (5.72" – See Dimensional Drawing)
+Assembly, Rail for Diesel/Gas (5.72" – See Dimensional Drawing)
+Assembly, Rail (6.22" – See Dimensional Drawing)
+Mount, Direct
+Protector, Oil Cap with Foam Gasket
+Hub, “H” 30mm (M8 Keyway) (Not Shown)
+Kit, Oil Drain ( 3/8" x 24") (Not Shown)
+Cover, Oil, Flip Top (0.188") (Not Shown)
+
+6124
+33006
+30696
+816771
+818333
+818442
+815261
+
+DESCRIPTION
+Seal Kit – Standard
+Valve Kit – Standard
+Oil, Bottle (21 oz) ISO 68 Hydraulic
+Lubricate, Antiseize (8 oz) (See Tech Bulletin 095)
+Models 1051, 1051C, 1051D
+Gasket, Liquid (3 oz)
+Socket, Seal Case 1/2" Drive (Not Shown)
+Pliers, Reverse (Not Shown)
+Head, Complete with NBR Seals and O-Rings Model 1051
+Head, Complete with NBR Seals and O-Rings Model 1051C
+Head, Complete with NBR Seals and O-Rings Model 1051D
+Head, Complete with NBR Seals and O-Rings Model 1057
+
+Kits – FPM (.0110), EPDM (.0220), FFKM (.0770) and STHT (.3400) listed on page 4.
+
+QTY
+1
+2
+2
+1
+1
+1
+1
+1
+1
+1
+1
+
+16.10 (409) (1051, 1051C, 1051D)
+16.25 (413) (1057)
+12.60 (320)
+9.65 (245)
+9.59 (243.5)
+2X 1⁄2" NPT (F)
+DISCHARGE
+
+12.99 (330)
+2.28
+(58)
+1.22(31)
+6.45
+(164)
+3.54
+(90)
+
+1.30(33)
+
+.315(8)
+
+5.72
+(145)
+30613
+990550
+
+Ø 1.181 (30)
+
+6.22
+(158)
+76513
+
+2X 1⁄8" NPT (F)
+FLUSHING
+
+3.46 (88)
+6.06 (154)
+
+1.38
+(35)
+
+4X
+M10 X 1.5
+18 DEEP
+
+2X 3⁄4" NPT (F)
+INLET
+
+2X M4.9 Ø
+GROUNDING
+WIRE HOLE
+
+WELDED IN SUPPORT
+990550 ONLY
+
+4X
+Ø 11MM
+THRU
+
+6.69 (70)
+
+Models: 1051, 1051C, 1051D, 1057
+
+SEAL KITS One (1) seal kit required per pump
+PUMP MODELS
+1051, 1051C, 1051D, 1057
+
+NBR (STD)
+33916*
+
+FPM (.0110)
+30986*
+
+ITEM (Included in Seal Kits)
+97
+106
+121
+127
+
+17399
+44035
+14762
+103692
+
+14160
+44388
+11737
+103692
+
+EPDM (.0220)  FFKM (.0770)
+33913*
+76913*
+46204
+46208
+46205
+103692
+
+701715
+703243
+701851
+103692
+
+STHT (.3400)
+76062
+17399
+76035
+14762
+103692
+
+DESCRIPTION
+O-Ring, Plunger Retainer
+Seal, Low-Pressure with SS-Spring
+O-Ring, Seal Case
+V-Packing
+
+QTY
+3
+3
+3
+6
+
+DESCRIPTION
+Backup Ring, Seat
+O-Ring, Seat
+Seat
+Valve
+Spring
+Retainer, Spring
+O-Ring, Valve Plug
+
+QTY
+3
+3
+3
+3
+3
+3
+3
+
+* Review material codes for individual items (STG may be used as alternative)
+ Silicone oil/grease required
+
+VALVE KITS Two (2) valve kits required per pump
+PUMP MODELS
+1051, 1051C, 1051D, 1057
+ITEM (Included in Valve Kits)
+162
+163
+164
+166
+167
+168
+172
+
+NBR (STD)
+34387
+
+FPM (.0110)
+30987
+
+43248
+43249
+44037
+48793
+44039
+44564
+17617
+
+43248
+44383
+44037
+48793
+44039
+44564
+11691
+
+EPDM (.0220)  FFKM (.0770)
+31258
+76385
+43248
+46206
+44037
+48793
+44039
+44564
+46207
+
+43248
+701852
+44037
+48793
+44039
+44564
+701853
+
+STHT (.3400)
+34387
+43248
+43249
+44037
+48793
+44039
+44564
+17617
+
+ Silicone oil/grease required
+
+• CAUTIONS AND WARNINGS
+All high-pressure systems require a primary pressure regulating device (e.g. regulator, unloader) and a secondary pressure relief device (e.g. pop-off valve, relief valve). Failure to install such
+relief devices could result in personal injury or damage to pump or property. Cat Pumps does not assume any liability or responsibility for the operation of a customer’s high-pressure system.
+Read all CAUTIONS and WARNINGS before commencing service or operation of any high-pressure system. The CAUTIONS and WARNINGS are included in each Service Manual and with each
+Accessory Data sheet. CAUTIONS and WARNINGS can also be viewed online at www.catpumps.com/dynamic-literature/cautions-and-warnings or can be requested directly from Cat Pumps.
+WARRANTY
+View the Limited Warranty online at www.catpumps.com/literature/cat-pumps-limited-warranty
+
+CAT PUMPS 1681 94th Lane N.E., Minneapolis, MN 55449-4324 P: (763) 780-5440 F: (763) 780-2958 E: techsupport@catpumps.com www.catpumps.com
+©2016–2025 Cat Pumps Corporation. All Rights Reserved. PN 99DAT017 Rev H 25017 3/25
+
+

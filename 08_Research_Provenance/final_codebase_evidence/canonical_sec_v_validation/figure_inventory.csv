@@ -1,0 +1,5 @@
+figure,source_script,input,output,status,limitation
+R_EH_by_leakage_class.svg,analysis_pipeline/run_uci_analysis.py,cycle_metrics.csv,canonical_trapezoid_20261128/figures/R_EH_by_leakage_class.svg,Regenerated; R_EH unchanged,Simple mean bar plot; no uncertainty interval.
+SEC_V_by_leakage_class.svg,analysis_pipeline/run_uci_analysis.py,cycle_metrics.csv,canonical_trapezoid_20261128/figures/SEC_V_by_leakage_class.svg,Regenerated; canonical trapezoid values,Simple mean bar plot; no uncertainty interval.
+matched_stratum_contrasts.svg,analysis_pipeline/run_uci_analysis.py,uncertainty_summary.csv,canonical_trapezoid_20261128/figures/matched_stratum_contrasts.svg,"Regenerated; zero reference, numeric ticks and bootstrap intervals",SVG labels require final conference-size proofing.
+power_flow_decomposition.svg,analysis_pipeline/run_uci_analysis.py,uncertainty_summary.csv,canonical_trapezoid_20261128/figures/power_flow_decomposition.svg,Regenerated; separate units and scales by panel,"Shows associated contrasts, not causal effects."

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="390">
+<rect width="100%" height="100%" fill="white"/>
+<text x="520.0" y="24" text-anchor="middle" font-size="18">Matched-stratum electrical input and delivered flow (95% bootstrap CI)</text>
+<text x="292.0" y="58" text-anchor="middle" font-size="15">Electrical power</text>
+<line x1="72.0" y1="83" x2="72.0" y2="306" stroke="#dddddd"/>
+<line x1="182.0" y1="83" x2="182.0" y2="306" stroke="#dddddd"/>
+<line x1="292.0" y1="83" x2="292.0" y2="306" stroke="#dddddd"/>
+<line x1="402.0" y1="83" x2="402.0" y2="306" stroke="#dddddd"/>
+<line x1="512.0" y1="83" x2="512.0" y2="306" stroke="#dddddd"/>
+<line x1="114.6" y1="83" x2="114.6" y2="306" stroke="#555" stroke-dasharray="5,4"/>
+<text x="64" y="135" text-anchor="end" font-size="13">1 − none</text>
+<line x1="226.6" y1="130" x2="383.5" y2="130" stroke="#356aa0" stroke-width="3"/>
+<line x1="226.6" y1="124" x2="226.6" y2="136" stroke="#356aa0"/>
+<line x1="383.5" y1="124" x2="383.5" y2="136" stroke="#356aa0"/>
+<circle cx="301.1" cy="130" r="5" fill="#356aa0"/>
+<text x="510" y="150" text-anchor="end" font-size="11">58.8 [35.3, 84.8]</text>
+<text x="64" y="210" text-anchor="end" font-size="13">2 − none</text>
+<line x1="287.7" y1="205" x2="469.4" y2="205" stroke="#c65d35" stroke-width="3"/>
+<line x1="287.7" y1="199" x2="287.7" y2="211" stroke="#c65d35"/>
+<line x1="469.4" y1="199" x2="469.4" y2="211" stroke="#c65d35"/>
+<circle cx="374.6" cy="205" r="5" fill="#c65d35"/>
+<text x="510" y="225" text-anchor="end" font-size="11">82 [54.6, 112]</text>
+<line x1="72.0" y1="306" x2="72.0" y2="311" stroke="black"/>
+<text x="72.0" y="324" text-anchor="middle" font-size="10">-13.4</text>
+<line x1="182.0" y1="306" x2="182.0" y2="311" stroke="black"/>
+<text x="182.0" y="324" text-anchor="middle" font-size="10">21.3</text>
+<line x1="292.0" y1="306" x2="292.0" y2="311" stroke="black"/>
+<text x="292.0" y="324" text-anchor="middle" font-size="10">55.9</text>
+<line x1="402.0" y1="306" x2="402.0" y2="311" stroke="black"/>
+<text x="402.0" y="324" text-anchor="middle" font-size="10">90.6</text>
+<line x1="512.0" y1="306" x2="512.0" y2="311" stroke="black"/>
+<text x="512.0" y="324" text-anchor="middle" font-size="10">125</text>
+<line x1="72" y1="306" x2="512" y2="306" stroke="black"/>
+<text x="292.0" y="372" text-anchor="middle" font-size="13">Difference (W)</text>
+<text x="792.0" y="58" text-anchor="middle" font-size="15">Delivered flow</text>
+<line x1="572.0" y1="83" x2="572.0" y2="306" stroke="#dddddd"/>
+<line x1="682.0" y1="83" x2="682.0" y2="306" stroke="#dddddd"/>
+<line x1="792.0" y1="83" x2="792.0" y2="306" stroke="#dddddd"/>
+<line x1="902.0" y1="83" x2="902.0" y2="306" stroke="#dddddd"/>
+<line x1="1012.0" y1="83" x2="1012.0" y2="306" stroke="#dddddd"/>
+<line x1="969.4" y1="83" x2="969.4" y2="306" stroke="#555" stroke-dasharray="5,4"/>
+<text x="564" y="135" text-anchor="end" font-size="13">1 − none</text>
+<line x1="673.4" y1="130" x2="831.8" y2="130" stroke="#356aa0" stroke-width="3"/>
+<line x1="673.4" y1="124" x2="673.4" y2="136" stroke="#356aa0"/>
+<line x1="831.8" y1="124" x2="831.8" y2="136" stroke="#356aa0"/>
+<circle cx="756.7" cy="130" r="5" fill="#356aa0"/>
+<text x="1010" y="150" text-anchor="end" font-size="11">-0.9 [-1.25, -0.582]</text>
+<text x="564" y="210" text-anchor="end" font-size="13">2 − none</text>
+<line x1="614.6" y1="205" x2="788.7" y2="205" stroke="#c65d35" stroke-width="3"/>
+<line x1="614.6" y1="199" x2="614.6" y2="211" stroke="#c65d35"/>
+<line x1="788.7" y1="199" x2="788.7" y2="211" stroke="#c65d35"/>
+<circle cx="705.0" cy="205" r="5" fill="#c65d35"/>
+<text x="1010" y="225" text-anchor="end" font-size="11">-1.12 [-1.5, -0.765]</text>
+<line x1="572.0" y1="306" x2="572.0" y2="311" stroke="black"/>
+<text x="572.0" y="324" text-anchor="middle" font-size="10">-1.68</text>
+<line x1="682.0" y1="306" x2="682.0" y2="311" stroke="black"/>
+<text x="682.0" y="324" text-anchor="middle" font-size="10">-1.22</text>
+<line x1="792.0" y1="306" x2="792.0" y2="311" stroke="black"/>
+<text x="792.0" y="324" text-anchor="middle" font-size="10">-0.751</text>
+<line x1="902.0" y1="306" x2="902.0" y2="311" stroke="black"/>
+<text x="902.0" y="324" text-anchor="middle" font-size="10">-0.285</text>
+<line x1="1012.0" y1="306" x2="1012.0" y2="311" stroke="black"/>
+<text x="1012.0" y="324" text-anchor="middle" font-size="10">0.18</text>
+<line x1="572" y1="306" x2="1012" y2="306" stroke="black"/>
+<text x="792.0" y="372" text-anchor="middle" font-size="13">Difference (L/min)</text>
+</svg>

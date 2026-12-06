@@ -1,0 +1,11 @@
+configuration,level,leak_factor,leak_area_m2,seal_popup,plunger,run_count,stop_time_s,solver,rel_tol,max_step_s,fast_restart,reference_rpm,multiplier,initial_motor_rpm,initial_crank_rpm,integrator_initial,status
+A,healthy,0,1e-09,Off,1,1,30,VariableStepAuto,1e-3,auto,off,958,not_applied,0,0,0,completed
+A,low,0.004,4e-07,"On, Run Time",1,1,30,VariableStepAuto,1e-3,auto,off,958,not_applied,0,0,0,completed
+A,moderate,0.012,1.2e-06,"On, Run Time",1,1,30,VariableStepAuto,1e-3,auto,off,958,not_applied,0,0,0,completed
+A,high,0.024,2.4e-06,"On, Run Time",1,3,30,VariableStepAuto,1e-3,auto,off,958,not_applied,0,0,0,completed
+A,upper,0.036,3.6e-06,"On, Run Time",1,1,30,VariableStepAuto,1e-3,auto,off,958,not_applied,0,0,0,completed
+B,healthy,0,1e-09,Off,1,1,30,VariableStepAuto,1e-3,auto,off,1028.0298,1.0731,0,0,0,blocked_exit137
+B,low,0.004,4e-07,"On, Run Time",1,1,30,VariableStepAuto,1e-3,auto,off,1028.0298,1.0731,0,0,0,not_started
+B,moderate,0.012,1.2e-06,"On, Run Time",1,1,30,VariableStepAuto,1e-3,auto,off,1028.0298,1.0731,0,0,0,not_started
+B,high,0.024,2.4e-06,"On, Run Time",1,3,30,VariableStepAuto,1e-3,auto,off,1028.0298,1.0731,0,0,0,not_started
+B,upper,0.036,3.6e-06,"On, Run Time",1,1,30,VariableStepAuto,1e-3,auto,off,1028.0298,1.0731,0,0,0,not_started

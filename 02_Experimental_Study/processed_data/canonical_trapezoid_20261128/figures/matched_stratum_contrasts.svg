@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="390">
+<rect width="100%" height="100%" fill="white"/>
+<text x="520.0" y="24" text-anchor="middle" font-size="18">Matched operating-stratum contrasts (mean difference; 95% bootstrap CI)</text>
+<text x="292.0" y="58" text-anchor="middle" font-size="15">R_EH</text>
+<line x1="72.0" y1="83" x2="72.0" y2="306" stroke="#dddddd"/>
+<line x1="182.0" y1="83" x2="182.0" y2="306" stroke="#dddddd"/>
+<line x1="292.0" y1="83" x2="292.0" y2="306" stroke="#dddddd"/>
+<line x1="402.0" y1="83" x2="402.0" y2="306" stroke="#dddddd"/>
+<line x1="512.0" y1="83" x2="512.0" y2="306" stroke="#dddddd"/>
+<line x1="114.6" y1="83" x2="114.6" y2="306" stroke="#555" stroke-dasharray="5,4"/>
+<text x="64" y="135" text-anchor="end" font-size="13">1 − none</text>
+<line x1="230.8" y1="130" x2="397.4" y2="130" stroke="#356aa0" stroke-width="3"/>
+<line x1="230.8" y1="124" x2="230.8" y2="136" stroke="#356aa0"/>
+<line x1="397.4" y1="124" x2="397.4" y2="136" stroke="#356aa0"/>
+<circle cx="310.3" cy="130" r="5" fill="#356aa0"/>
+<text x="510" y="150" text-anchor="end" font-size="11">0.347 [0.206, 0.501]</text>
+<text x="64" y="210" text-anchor="end" font-size="13">2 − none</text>
+<line x1="273.3" y1="205" x2="469.4" y2="205" stroke="#c65d35" stroke-width="3"/>
+<line x1="273.3" y1="199" x2="273.3" y2="211" stroke="#c65d35"/>
+<line x1="469.4" y1="199" x2="469.4" y2="211" stroke="#c65d35"/>
+<circle cx="367.3" cy="205" r="5" fill="#c65d35"/>
+<text x="510" y="225" text-anchor="end" font-size="11">0.448 [0.281, 0.629]</text>
+<line x1="72.0" y1="306" x2="72.0" y2="311" stroke="black"/>
+<text x="72.0" y="324" text-anchor="middle" font-size="10">-0.0755</text>
+<line x1="182.0" y1="306" x2="182.0" y2="311" stroke="black"/>
+<text x="182.0" y="324" text-anchor="middle" font-size="10">0.12</text>
+<line x1="292.0" y1="306" x2="292.0" y2="311" stroke="black"/>
+<text x="292.0" y="324" text-anchor="middle" font-size="10">0.315</text>
+<line x1="402.0" y1="306" x2="402.0" y2="311" stroke="black"/>
+<text x="402.0" y="324" text-anchor="middle" font-size="10">0.51</text>
+<line x1="512.0" y1="306" x2="512.0" y2="311" stroke="black"/>
+<text x="512.0" y="324" text-anchor="middle" font-size="10">0.705</text>
+<line x1="72" y1="306" x2="512" y2="306" stroke="black"/>
+<text x="292.0" y="372" text-anchor="middle" font-size="13">Difference in R_EH</text>
+<text x="792.0" y="58" text-anchor="middle" font-size="15">SEC_V (kWh/m³)</text>
+<line x1="572.0" y1="83" x2="572.0" y2="306" stroke="#dddddd"/>
+<line x1="682.0" y1="83" x2="682.0" y2="306" stroke="#dddddd"/>
+<line x1="792.0" y1="83" x2="792.0" y2="306" stroke="#dddddd"/>
+<line x1="902.0" y1="83" x2="902.0" y2="306" stroke="#dddddd"/>
+<line x1="1012.0" y1="83" x2="1012.0" y2="306" stroke="#dddddd"/>
+<line x1="614.6" y1="83" x2="614.6" y2="306" stroke="#555" stroke-dasharray="5,4"/>
+<text x="564" y="135" text-anchor="end" font-size="13">1 − none</text>
+<line x1="728.3" y1="130" x2="898.5" y2="130" stroke="#356aa0" stroke-width="3"/>
+<line x1="728.3" y1="124" x2="728.3" y2="136" stroke="#356aa0"/>
+<line x1="898.5" y1="124" x2="898.5" y2="136" stroke="#356aa0"/>
+<circle cx="809.4" cy="130" r="5" fill="#356aa0"/>
+<text x="1010" y="150" text-anchor="end" font-size="11">1.31 [0.762, 1.9]</text>
+<text x="564" y="210" text-anchor="end" font-size="13">2 − none</text>
+<line x1="769.1" y1="205" x2="969.4" y2="205" stroke="#c65d35" stroke-width="3"/>
+<line x1="769.1" y1="199" x2="769.1" y2="211" stroke="#c65d35"/>
+<line x1="969.4" y1="199" x2="969.4" y2="211" stroke="#c65d35"/>
+<circle cx="865.5" cy="205" r="5" fill="#c65d35"/>
+<text x="1010" y="225" text-anchor="end" font-size="11">1.68 [1.04, 2.38]</text>
+<line x1="572.0" y1="306" x2="572.0" y2="311" stroke="black"/>
+<text x="572.0" y="324" text-anchor="middle" font-size="10">-0.285</text>
+<line x1="682.0" y1="306" x2="682.0" y2="311" stroke="black"/>
+<text x="682.0" y="324" text-anchor="middle" font-size="10">0.452</text>
+<line x1="792.0" y1="306" x2="792.0" y2="311" stroke="black"/>
+<text x="792.0" y="324" text-anchor="middle" font-size="10">1.19</text>
+<line x1="902.0" y1="306" x2="902.0" y2="311" stroke="black"/>
+<text x="902.0" y="324" text-anchor="middle" font-size="10">1.93</text>
+<line x1="1012.0" y1="306" x2="1012.0" y2="311" stroke="black"/>
+<text x="1012.0" y="324" text-anchor="middle" font-size="10">2.66</text>
+<line x1="572" y1="306" x2="1012" y2="306" stroke="black"/>
+<text x="792.0" y="372" text-anchor="middle" font-size="13">Difference in SEC_V (kWh/m³)</text>
+</svg>

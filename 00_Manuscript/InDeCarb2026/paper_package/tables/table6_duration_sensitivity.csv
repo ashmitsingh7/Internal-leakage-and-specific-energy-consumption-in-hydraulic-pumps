@@ -1,0 +1,5 @@
+Comparison,Pe,Ph,Q,Speed,REH,SEC_V
+3s to 12s matched windows,+2.845,+2.514,+2.348,+2.529,+0.323,+0.486
+3s to 6s independent windows,+1.133,+1.004,+0.939,+0.997,+0.128,+0.192
+20s first to last 18 rev,+1.833,+1.607,+1.499,+1.674,+0.222,+0.329
+30s first to last windows,+1.902,+1.660,+1.547,+1.768,+0.239,+0.350

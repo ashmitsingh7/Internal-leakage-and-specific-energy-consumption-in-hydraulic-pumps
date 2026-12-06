@@ -1,0 +1,6 @@
+configuration,level,area_m2,run_count,status,convergence_0p5,convergence_2p0,repeatability_status,degradation_metrics_status
+B,healthy,1e-09,0,blocked_by_exit137,insufficient_data,insufficient_data,not_established,no_completed_V4_output
+B,low,4e-07,0,not_started,insufficient_data,insufficient_data,not_established,insufficient_data
+B,moderate,1.2e-06,0,not_started,insufficient_data,insufficient_data,not_established,insufficient_data
+B,high,2.4e-06,0,not_started,insufficient_data,insufficient_data,not_established,insufficient_data
+B,upper,3.6e-06,0,not_started,insufficient_data,insufficient_data,not_established,insufficient_data

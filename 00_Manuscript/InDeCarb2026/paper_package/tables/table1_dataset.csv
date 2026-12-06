@@ -1,0 +1,14 @@
+Item,Value
+Source,UCI dataset 447 DOI 10.24432/C5CW21 CC BY 4.0
+Cycles,2205 (60 s each)
+Stable cycles (flag=0),1449 (489 no leakage; 480 weak; 480 severe)
+Experimental runs,144 stable runs (194 contiguous runs before filtering)
+Matched configurations,48 (16 per cooler condition)
+Electrical motor power EPS1,100 Hz W
+Pressure PS1-PS6,100 Hz bar (not used)
+Primary flow FS1,10 Hz L/min
+Secondary flow FS2,10 Hz L/min (not used)
+Cooler condition,"3, 20, 100 %"
+Valve condition,"73, 80, 90, 100 %"
+Accumulator pressure,"90, 100, 115, 130 bar"
+Leakage label,0 none 1 weak 2 severe

@@ -1,0 +1,5 @@
+interval,start_s,end_s,metric,contrast,n_matched_strata,mean_difference,ci95_low,ci95_high
+full_cycle_loaded_metric,0.0,59.9,SEC_V_kWh_m3,1_minus_0,48,1.4749332496677319,0.8656269193029279,2.1430537738424524
+full_cycle_loaded_metric,0.0,59.9,SEC_V_kWh_m3,2_minus_0,48,1.9042007024007077,1.1827263423206706,2.6878030564033732
+loaded_interval,10.0,59.9,SEC_V_kWh_m3,1_minus_0,48,1.2969632547089687,0.7572456780418345,1.88971956227208
+loaded_interval,10.0,59.9,SEC_V_kWh_m3,2_minus_0,48,1.6710638718292241,1.0291190605546892,2.3626404835325374

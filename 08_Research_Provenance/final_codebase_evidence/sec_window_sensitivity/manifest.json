@@ -1,0 +1,28 @@
+{
+  "analysis": "non-destructive SEC_V integration sensitivity",
+  "historical_method": "sum of EPS1[10.0<=t<=59.9]*0.01; sum of FS1[10.0<=t<=59.9]*0.1",
+  "recommended_sensitivity_method": "trapezoid at native sampling rates on shared endpoints [10.0,59.9] s",
+  "common_elapsed_duration_s": 49.9,
+  "selection": {
+    "EPS1": [
+      1000,
+      5990,
+      4991
+    ],
+    "FS1": [
+      100,
+      599,
+      500
+    ]
+  },
+  "stable_cycles": 1449,
+  "matched_strata": 48,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261123,
+  "input_sha256": {
+    "profile.txt": "867987ca884b2f0fd607ad3918329eba887d095af2befa21122cea518eaa584a",
+    "EPS1.txt": "2a8d13ca793bb36c0ec4afd27b0103b97b3c1b5a176677be5e7a2ae98c277ab9",
+    "FS1.txt": "7ff09b17047f776befc136b7902bc7bd4419f96dc107a7ae94d8c412effe0375"
+  },
+  "script_sha256": "c72ad84da0b657e3ebd766fc22a33b564ea61768003ca3ed5771fdd26dbe809d"
+}

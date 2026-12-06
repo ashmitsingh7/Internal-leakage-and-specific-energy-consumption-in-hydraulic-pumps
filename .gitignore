@@ -1,0 +1,12 @@
+# Historical archive exceeds GitHub's per-file limits; retained locally.
+/99_Archive/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# MATLAB-generated build/cache files
+**/slprj/
+**/codegen/
+*.asv

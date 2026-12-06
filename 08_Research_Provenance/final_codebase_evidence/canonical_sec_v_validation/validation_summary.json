@@ -1,0 +1,8 @@
+{
+  "checks_passed": 21,
+  "checks_total": 21,
+  "canonical_output": "/home/singh/Documents/Industrial_Pump_Energy_Degradation_Research/02_Experimental_Study/processed_data/canonical_trapezoid_20261128",
+  "historical_output": "/home/singh/Documents/Industrial_Pump_Energy_Degradation_Research/02_Experimental_Study/processed_data",
+  "sensitivity_output": "/home/singh/Documents/Industrial_Pump_Energy_Degradation_Research/08_Research_Provenance/final_codebase_evidence/sec_window_sensitivity",
+  "validation_status": "PASS"
+}
